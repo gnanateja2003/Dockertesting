@@ -1,0 +1,5 @@
+FROM nginx
+MAINTAINER TEJA
+EXPOSE 80
+COPY . .
+
